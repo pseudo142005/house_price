@@ -35,7 +35,7 @@ pipeline {
 }
 	stage("Update deployment"){
                 steps{
-                    sh "kubectl set image deployment house_price1 house_price=pseudo14/house_price:${BUILD_NUMBER}"
+                    sh "kubectl set image deployment price1 house_price=pseudo14/house_price:${BUILD_NUMBER}"
                 }
             }
         }
