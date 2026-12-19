@@ -4,7 +4,7 @@ import pandas as pd
 
 with open("model.pkl","rb") as f:	
 	model = pkl.load(f)
-	df = pd.read_csv("houses.csv")
+	df = pd.read_csv("data/houses.csv")
 
 # Apply the same dummy encoding used during training
 df_encoded = pd.get_dummies(df, drop_first=True)
