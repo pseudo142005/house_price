@@ -2,7 +2,7 @@
 import pickle  as pkl
 import pandas as pd
 
-with open("model.pkl","r") as f:	
+with open("model.pkl","rb") as f:	
 	model = pkl.load(f)
 	df = pd.read_csv("houses.csv")
 
