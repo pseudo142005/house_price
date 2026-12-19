@@ -2,8 +2,9 @@
 import pickle  as pkl
 import pandas as pd
 
-model = pkl.load("model.pkl")
-df = pd.read_csv("your_test_data.csv")
+with open("model.pkl","r") as f:	
+	model = pkl.load(f)
+	df = pd.read_csv("houses.csv")
 
 # Apply the same dummy encoding used during training
 df_encoded = pd.get_dummies(df, drop_first=True)
